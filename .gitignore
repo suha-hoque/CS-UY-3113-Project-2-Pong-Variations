@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Compiled / build files
+*.o
+*.out
+*.exe
+*.app
+
+# Build folders
+build/
+bin/
+out/
+
+# VS Code
+.vscode/
